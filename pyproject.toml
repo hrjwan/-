@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-audio-batcher"
+version = "0.1.0"
+description = "A small CLI for batch converting video files to audio with ffmpeg."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Codex" }]
+license = { text = "MIT" }
+dependencies = ["dashscope>=1.20.0"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Sound/Audio :: Conversion",
+]
+
+[project.scripts]
+video-audio-batcher = "video_audio_batcher.converter:main"
+aliyun-mp3-transcriber = "video_audio_batcher.transcriber:main"
+
+[tool.setuptools]
+packages = ["video_audio_batcher"]
